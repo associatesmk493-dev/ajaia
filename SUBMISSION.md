@@ -9,7 +9,7 @@ A lightweight collaborative document editor: create, format, import and share do
 | Item | Link |
 | --- | --- |
 | Source code | https://github.com/associatesmk493-dev/ajaia |
-| Live deployment | [add live URL] |
+| Live deployment | https://ajaia-ashy-ten.vercel.app |
 | Walkthrough video | [add video link] |
 
 ## Test accounts
